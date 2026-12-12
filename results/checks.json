@@ -1,0 +1,273 @@
+{
+  "model": "Uniform product of six single-qubit Pauli eigenrays; exact output density comparison.",
+  "boolean_phase_classes": [
+    {
+      "qubits": 1,
+      "nonconstant_sign_functions": 2,
+      "minimum_detected": 4,
+      "minimizers": 2,
+      "distinct_detection_counts": 1
+    },
+    {
+      "qubits": 2,
+      "nonconstant_sign_functions": 14,
+      "minimum_detected": 24,
+      "minimizers": 12,
+      "distinct_detection_counts": 2
+    },
+    {
+      "qubits": 3,
+      "nonconstant_sign_functions": 254,
+      "minimum_detected": 124,
+      "minimizers": 16,
+      "distinct_detection_counts": 9
+    },
+    {
+      "qubits": 4,
+      "nonconstant_sign_functions": 65534,
+      "minimum_detected": 624,
+      "minimizers": 32,
+      "distinct_detection_counts": 37
+    }
+  ],
+  "fourth_root_monomial_classes": [
+    {
+      "qubits": 1,
+      "nonidentity_projective_unitaries": 7,
+      "minimum_detected": 4,
+      "minimizers": 5,
+      "histogram": {
+        "4": 5,
+        "6": 2
+      }
+    },
+    {
+      "qubits": 2,
+      "nonidentity_projective_unitaries": 1535,
+      "minimum_detected": 24,
+      "minimizers": 38,
+      "histogram": {
+        "24": 38,
+        "28": 40,
+        "30": 40,
+        "32": 165,
+        "34": 424,
+        "35": 384,
+        "36": 444
+      }
+    }
+  ],
+  "explicit_witnesses": [
+    {
+      "qubits": 1,
+      "total_rays": 6,
+      "flip_one_basis_phase": 4,
+      "controlled_x": 4
+    },
+    {
+      "qubits": 2,
+      "total_rays": 36,
+      "flip_one_basis_phase": 24,
+      "controlled_x": 24
+    },
+    {
+      "qubits": 3,
+      "total_rays": 216,
+      "flip_one_basis_phase": 124,
+      "controlled_x": 124
+    },
+    {
+      "qubits": 4,
+      "total_rays": 1296,
+      "flip_one_basis_phase": 624,
+      "controlled_x": 624
+    },
+    {
+      "qubits": 5,
+      "total_rays": 7776,
+      "flip_one_basis_phase": 3124,
+      "controlled_x": 3124
+    }
+  ],
+  "channel_witnesses": [
+    {
+      "qubits": 1,
+      "marked_dephasing_vs_identity": 4,
+      "parity_measure_and_prepare_pair": 2
+    },
+    {
+      "qubits": 2,
+      "marked_dephasing_vs_identity": 24,
+      "parity_measure_and_prepare_pair": 4
+    },
+    {
+      "qubits": 3,
+      "marked_dephasing_vs_identity": 124,
+      "parity_measure_and_prepare_pair": 8
+    },
+    {
+      "qubits": 4,
+      "marked_dephasing_vs_identity": 624,
+      "parity_measure_and_prepare_pair": 16
+    },
+    {
+      "qubits": 5,
+      "marked_dephasing_vs_identity": 3124,
+      "parity_measure_and_prepare_pair": 32
+    }
+  ],
+  "nonempty_cross_agreeing_families": [
+    {
+      "alphabet": 2,
+      "coordinates": 1,
+      "maximum_sum": 2,
+      "by_number_of_matching_pivot_coordinates": [
+        2
+      ]
+    },
+    {
+      "alphabet": 2,
+      "coordinates": 2,
+      "maximum_sum": 4,
+      "by_number_of_matching_pivot_coordinates": [
+        4,
+        4
+      ]
+    },
+    {
+      "alphabet": 2,
+      "coordinates": 3,
+      "maximum_sum": 8,
+      "by_number_of_matching_pivot_coordinates": [
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "alphabet": 2,
+      "coordinates": 4,
+      "maximum_sum": 16,
+      "by_number_of_matching_pivot_coordinates": [
+        16,
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "alphabet": 3,
+      "coordinates": 1,
+      "maximum_sum": 2,
+      "by_number_of_matching_pivot_coordinates": [
+        2
+      ]
+    },
+    {
+      "alphabet": 3,
+      "coordinates": 2,
+      "maximum_sum": 6,
+      "by_number_of_matching_pivot_coordinates": [
+        6,
+        6
+      ]
+    },
+    {
+      "alphabet": 3,
+      "coordinates": 3,
+      "maximum_sum": 20,
+      "by_number_of_matching_pivot_coordinates": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "alphabet": 3,
+      "coordinates": 4,
+      "maximum_sum": 66,
+      "by_number_of_matching_pivot_coordinates": [
+        66,
+        66,
+        66,
+        66
+      ]
+    },
+    {
+      "alphabet": 4,
+      "coordinates": 1,
+      "maximum_sum": 2,
+      "by_number_of_matching_pivot_coordinates": [
+        2
+      ]
+    },
+    {
+      "alphabet": 4,
+      "coordinates": 2,
+      "maximum_sum": 8,
+      "by_number_of_matching_pivot_coordinates": [
+        8,
+        8
+      ]
+    },
+    {
+      "alphabet": 4,
+      "coordinates": 3,
+      "maximum_sum": 38,
+      "by_number_of_matching_pivot_coordinates": [
+        38,
+        38,
+        38
+      ]
+    },
+    {
+      "alphabet": 4,
+      "coordinates": 4,
+      "maximum_sum": 176,
+      "by_number_of_matching_pivot_coordinates": [
+        176,
+        176,
+        176,
+        176
+      ]
+    },
+    {
+      "alphabet": 6,
+      "coordinates": 1,
+      "maximum_sum": 2,
+      "by_number_of_matching_pivot_coordinates": [
+        2
+      ]
+    },
+    {
+      "alphabet": 6,
+      "coordinates": 2,
+      "maximum_sum": 12,
+      "by_number_of_matching_pivot_coordinates": [
+        12,
+        12
+      ]
+    },
+    {
+      "alphabet": 6,
+      "coordinates": 3,
+      "maximum_sum": 92,
+      "by_number_of_matching_pivot_coordinates": [
+        92,
+        92,
+        92
+      ]
+    },
+    {
+      "alphabet": 6,
+      "coordinates": 4,
+      "maximum_sum": 672,
+      "by_number_of_matching_pivot_coordinates": [
+        672,
+        672,
+        672,
+        672
+      ]
+    }
+  ]
+}
