@@ -4,7 +4,7 @@ How often can a random test expose a difference between two quantum programs? On
 
 **For any two inequivalent $n$-qubit unitary programs, at least $5^n-1$ of the $6^n$ inputs detect a difference.** This bound is sharp. It also holds when the specification is unitary and the implementation is an arbitrary quantum channel.
 
-[Read the first draft (PDF)](paper/main.pdf) · [Lean 4 theorems and build instructions](formal/README.md) · [Exact enumeration results](results/checks.json)
+[Read the first draft (PDF)](preprint/main.pdf) · [Lean 4 theorems and build instructions](lean/README.md) · [Exact enumeration results](preprint/results/checks.json)
 
 ## What the bound means
 
@@ -36,9 +36,9 @@ Burgholzer, Kueng and Wille proved the qualitative guarantee that at least one o
 With Python 3.10 or later, run the following from this project directory. The script uses only the standard library and regenerates the result table.
 
 ```sh
-python3 experiments/verify.py
+python3 preprint/experiments/verify.py
 ```
 
 The checks exhaust 65,534 nonconstant four-qubit Boolean phase functions and 1,535 two-qubit fourth-root monomial unitaries up to scalar phase, excluding the identity class. They also check two explicit circuit families, a marked dephasing channel, and the parity measure-and-prepare pair through five qubits, together with small finite cross-agreement optima. The analytic proof handles the continuous space of all unitaries.
 
-Run the Lean replay as described in the formal directory.
+Run the Lean replay as described in the `lean/` directory.
